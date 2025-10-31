@@ -4,7 +4,7 @@ Sistema cliente-servidor donde los clientes envían tareas matemáticas y los wo
 
 ## Requisitos
 
-- Python 3.x
+- Python 3
 - SQLite3 (viene incluido con Python)
 
 ## Cómo ejecutar
